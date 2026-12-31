@@ -26,9 +26,30 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Arrastrarlo | Lo cambia de sitio |
 | Clic en el icono de la bandeja | Se asoma por delante de las ventanas un momento |
 | Clic en una visita | Le hace un mimo |
-| Clic derecho | Actualizaciones, diario, nombre, visitas, álbum, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
+| Clic derecho | Actualizaciones, diario, tienda, nombre, visitas, álbum, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
 
-Arriba, en su panel, hay dos botones más: el **librito** abre su diario y el **lápiz** le pone nombre.
+Arriba, en su panel, hay tres botones más: la **bolsa** abre la tienda, el **librito** abre su diario y el **lápiz** le pone nombre.
+
+## Juegos
+
+El botón **Jugar** de su panel ofrece cuatro. Si tiene visita, juegan los dos.
+
+| Juego | Cómo se juega |
+|---|---|
+| Pelota | Dale con el cursor antes de que se pare; cinco toques y listo |
+| Lluvia de estrellas | Titilo sigue tu cursor: llévalo debajo de las que caen. Las rosadas valen por tres |
+| Escondite | Se esconde tras un arbusto. Espera a que asome y haz clic; son tres rondas |
+| Eco | Canta una melodía con cuatro luces y la repites. Cada vez añade una nota, y te perdona un despiste |
+
+No se pierde nunca. Si te vas a medias, el juego se recoge solo, y el aspa lo deja en cualquier momento.
+
+## Tienda
+
+Hay 18 accesorios: gorros, gafas, un bigote, collares, bufanda, capa… Puede llevar uno en la cabeza, otro en la cara y otro al cuello.
+
+![Titilo se prueba unos auriculares en la tienda](tienda.png)
+
+Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan con dinero de ninguna forma. Al pasar el cursor por encima de algo se lo prueba; con un clic lo compras y, si ya es suyo, se lo pones o se lo quitas. También los lleva puestos cuando va de visita.
 
 ## Pasárselo a un amigo
 
@@ -64,7 +85,7 @@ Juntos no se limitan a repetir el mismo gesto: uno propone, el otro lo mira y co
 
 Lo que más hacen depende de cómo sean los dos. Si le das de comer al tuyo, la visita también come, y si juegas a la pelota, se apunta. En cuanto lo tocas, dejan la escena y te atienden.
 
-La tarjeta solo lleva cosas del muñeco: nombre, aspecto, etapa, personalidad, un regalo y un número al azar que lo distingue. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar».
+La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, personalidad, un regalo y un número al azar que lo distingue. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar».
 
 ## Se adapta a cada equipo
 
@@ -72,6 +93,7 @@ La tarjeta solo lleva cosas del muñeco: nombre, aspecto, etapa, personalidad, u
 - **Windows 10 y 11:** esquinas y tipo de letra de cada uno.
 - **Tamaño de pantalla:** se dibuja a la escala de tu monitor, sin emborronarse.
 - **Luz:** toma un poco del color de lo que tiene detrás. Para eso mira solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores, que no se guarda ni se envía.
+- **Potencia:** en un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si una ventana lo tapa deja de dibujarse.
 
 ## Recuerdos
 
