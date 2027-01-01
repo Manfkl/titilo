@@ -26,9 +26,9 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Arrastrarlo | Lo cambia de sitio |
 | Clic en el icono de la bandeja | Se asoma por delante de las ventanas un momento |
 | Clic en una visita | Le hace un mimo |
-| Clic derecho | Actualizaciones, diario, tienda, nombre, visitas, álbum, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
+| Clic derecho | Actualizaciones, diario, álbum, tienda, nombre, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
 
-Arriba, en su panel, hay tres botones más: la **bolsa** abre la tienda, el **librito** abre su diario y el **lápiz** le pone nombre.
+Arriba, en su panel, hay tres botones más: la **bolsa** abre la tienda, el **librito** abre su diario (con el álbum, los tesoros y los amigos en las demás pestañas) y el **lápiz** le pone nombre.
 
 ## Juegos
 
@@ -47,9 +47,17 @@ No se pierde nunca. Si te vas a medias, el juego se recoge solo, y el aspa lo de
 
 Hay 18 accesorios: gorros, gafas, un bigote, collares, bufanda, capa… Puede llevar uno en la cabeza, otro en la cara y otro al cuello.
 
-![Titilo se prueba unos auriculares en la tienda](tienda.png)
+![Titilo se prueba un accesorio en la tienda](tienda.png)
 
 Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan con dinero de ninguna forma. Al pasar el cursor por encima de algo se lo prueba; con un clic lo compras y, si ya es suyo, se lo pones o se lo quitas. También los lleva puestos cuando va de visita.
+
+### Regalar accesorios a un amigo
+
+1. En la pestaña **Amigos** del librito, haz clic en el paquetito de su ficha. Para que aparezca, antes tiene que haber venido de visita.
+2. Elige el accesorio y pulsa **Envolver y copiar**. Deja de ser tuyo.
+3. Pega el mensaje en el chat. Tu amigo lo copia y, en su Titilo, hace clic derecho > **Visitas** > **Abrir el regalo copiado**.
+
+Cada regalo lleva escrito para quién es: solo lo abre ese Titilo, y una sola vez. Si se pierde el mensaje, **Copiar el último** lo recupera sin gastar nada más. Si tu amigo ya tenía ese accesorio, se queda con las estrellitas que vale. Para intercambiar, os regaláis uno cada uno.
 
 ## Pasárselo a un amigo
 
@@ -85,7 +93,7 @@ Juntos no se limitan a repetir el mismo gesto: uno propone, el otro lo mira y co
 
 Lo que más hacen depende de cómo sean los dos. Si le das de comer al tuyo, la visita también come, y si juegas a la pelota, se apunta. En cuanto lo tocas, dejan la escena y te atienden.
 
-La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, personalidad, un regalo y un número al azar que lo distingue. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar».
+La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, personalidad, un regalo y un número al azar que lo distingue. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar» o «Abrir el regalo».
 
 ## Se adapta a cada equipo
 
@@ -128,7 +136,11 @@ Cada una trae un regalo propio una vez al año. La fecha de tu cumpleaños se el
 
 Orejas (6), cola (4) y dibujo (4) también salen al azar.
 
-Al cuidarlo se llena la barra de **Amistad**. Cada vez que se completa ganas una tirada, y aparece una ruleta entre sus botones. Las tiradas solo dan aspectos que aún no tienes, así que con doce se completa el álbum. Cambiar de aspecto no afecta a su evolución, y desde el álbum puedes volver a ponerle cualquiera.
+Al cuidarlo se llena la barra de **Amistad**. Cada vez que se completa ganas una tirada, y aparece una ruleta entre sus botones. Las tiradas solo dan aspectos que aún no tienes, hasta completar los doce.
+
+![El álbum, con los aspectos conseguidos y las siluetas de los que faltan](album.png)
+
+El **álbum** es una pestaña del librito. Enseña dibujados los que ya han salido y, de los demás, solo la silueta y la rareza. Con un clic le pones cualquiera de los tuyos. Cambiar de aspecto no afecta a su evolución.
 
 ## Cada uno es distinto
 

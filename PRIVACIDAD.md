@@ -18,11 +18,13 @@ Nada de eso sale de tu equipo por su cuenta. Para borrarlo, elimina esa carpeta.
 ## Qué mira mientras funciona
 
 - **Pantalla:** para tomar la luz de tu fondo, lee solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores. No la guarda ni la envía.
-- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada», y solo escribe en él cuando pulsas «Copiar mi tarjeta».
+- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada» o «Abrir el regalo copiado», y solo escribe en él cuando copias tu tarjeta o un regalo.
 
 ## Qué compartes tú
 
 La tarjeta de visita es un texto que decides enviar a un amigo por el medio que quieras. Lleva el nombre, el aspecto, los accesorios, la etapa y la personalidad de tu mascota, un regalo y un número al azar que la distingue. No incluye tu cumpleaños ni datos de tu equipo.
+
+Los accesorios que regalas viajan igual: el mensaje lleva el nombre de tu mascota, el accesorio y el número de la mascota que puede abrirlo.
 
 ## Internet
 
