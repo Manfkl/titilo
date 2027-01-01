@@ -37,7 +37,7 @@ Al pie de su panel están sus cinco sitios, y desde cada uno se vuelve con la fl
 | **Álbum** | Las fotos de los aspectos que ya han salido |
 | **Vitrina** | Los tesoros que ha encontrado; abajo, los de los días especiales |
 | **Amigos** | Un corcho con la foto de cada visita |
-| **Tienda** | Un puesto con accesorios, a cambio de estrellitas |
+| **Tienda** | Un puesto con accesorios y cosas para su rincón, a cambio de estrellitas |
 
 El **lápiz** de la esquina le pone nombre.
 
@@ -58,11 +58,28 @@ No se pierde nunca. Si te vas a medias, el juego se recoge solo, y el aspa lo de
 
 ## Tienda
 
-Hay 18 accesorios: gorros, gafas, un bigote, collares, bufanda, capa… Puede llevar uno en la cabeza, otro en la cara y otro al cuello.
+![Las cuatro secciones de la tienda](tienda.png)
 
-![Titilo se prueba un accesorio en la tienda](tienda.png)
+Hay 72 cosas en cuatro secciones, que se pasan con las flechas del letrero:
 
-Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan con dinero de ninguna forma. Al pasar el cursor por encima de algo se lo prueba; con un clic lo compras y, si ya es suyo, se lo pones o se lo quitas. También los lleva puestos cuando va de visita.
+| Sección | Qué hay |
+|---|---|
+| **Sombreros** | 18: desde un brote o una corona de flores hasta un casco vikingo, un sombrero de mago o una aureola |
+| **Cara y cuello** | 18: gafas, parche, monóculo, bigote, corbata, pañuelo, collares, bufanda, capa… |
+| **Espalda y mano** | 18: mochila, caparazón, guitarra, alas, mochila cohete… y, en la mano, un globo, un paraguas, una taza de chocolate o una varita |
+| **Su rincón** | 12 objetos que lo acompañan (cada uno reacciona al tocarlo) y 6 alfombras |
+
+Puede llevar a la vez una cosa en la cabeza, en la cara, al cuello, a la espalda y en la mano, además de un objeto y una alfombra en su rincón.
+
+Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan con dinero de ninguna forma. Al pasar el cursor por encima de algo se lo prueba; con un clic lo compras y, si ya es suyo, se lo pones o se lo quitas. También lleva puestas sus cosas cuando va de visita (el rincón se queda en casa).
+
+### Cambiar el color
+
+Haz clic en algo que ya sea suyo y en el mostrador aparecerán **ocho colores**. Se prueban al pasar el cursor y se eligen con un clic, tantas veces como quieras y sin gastar estrellitas.
+
+### Su rincón
+
+El objeto con el que nace es suyo y gratis: para volver a él, haz clic en el que pone «Es el suyo de siempre». Los días de fiesta su sitio lo ocupa el adorno, y después vuelve el tuyo. Si durante la fiesta eliges un objeto, se pone al momento; al guardarlo, vuelve el adorno.
 
 ### Regalar accesorios a un amigo
 
@@ -70,7 +87,7 @@ Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan c
 2. Elige el accesorio y pulsa **Envolver y copiar**. Deja de ser tuyo.
 3. Pega el mensaje en el chat. Tu amigo lo copia y, en su Titilo, hace clic derecho > **Visitas** > **Abrir el regalo copiado**.
 
-Cada regalo lleva escrito para quién es: solo lo abre ese Titilo, y una sola vez. Si se pierde el mensaje, **Copiar el último** lo recupera sin gastar nada más. Si tu amigo ya tenía ese accesorio, se queda con las estrellitas que vale. Para intercambiar, os regaláis uno cada uno.
+Cada regalo lleva escrito para quién es: solo lo abre ese Titilo, y una sola vez. Si se pierde el mensaje, **Copiar el último** lo recupera sin gastar nada más. Si tu amigo ya tenía ese accesorio, se queda con las estrellitas que vale. Para intercambiar, os regaláis uno cada uno. Las cosas nuevas de la versión 0.12 solo las entiende un Titilo actualizado.
 
 ## Pasárselo a un amigo
 
@@ -190,10 +207,10 @@ Al nacer recibe una personalidad propia, que conserva aunque le cambies el aspec
 - **Tres manías** de once: tararear, voltereta, bailar, estornudar, perseguirse la cola, dar cabezadas, mirar las estrellas, abrazarse, frotarse la barriga, brincar o cazar luciérnagas.
 - **Andares:** a pasitos, a saltitos, patoso o casi flotando.
 - **Saludo** cuando vuelves tras un rato. Los tímidos primero se sonrojan, hasta que cogen confianza.
-- **Un objeto propio,** que va con su primera manía y lo acompaña los días sin fiesta: gramófono, telescopio, setas de luz, molinillo o arbusto de bayas.
+- **Un objeto propio,** que va con su primera manía y lo acompaña los días sin fiesta: gramófono, telescopio, setas de luz, molinillo o arbusto de bayas. Puedes cambiarlo por otro de la tienda.
 - **Comida favorita y rincón preferido.**
 
-![Los cinco objetos, en reposo y al tocarlos](objetos.png)
+![Los doce objetos y las seis alfombras](objetos.png)
 
 Tu trato lo va moldeando: los mimos lo hacen más cariñoso y menos tímido; el juego, más inquieto.
 
