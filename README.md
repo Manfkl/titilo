@@ -2,7 +2,7 @@
 
 Una criatura de luz que vive en tu escritorio de Windows. Su nombre viene de «titilar», como la lucecita de su antena.
 
-No tiene ventana ni maquinita: pasea por la esquina inferior derecha, **detrás de tus programas**. No avisa, no suena por su cuenta y no roba el foco. Está ahí cuando te apetece mirarlo.
+No tiene ventana ni maquinita: pasea por la esquina inferior derecha, **detrás de tus programas**. No avisa (salvo que se lo pidas), no suena por su cuenta y no roba el foco. Está ahí cuando te apetece mirarlo.
 
 ![Dos Titilos se quedan dormidos uno junto al otro](titilos.png)
 
@@ -26,10 +26,11 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Clic en un paquete | Abre el regalo |
 | Arrastrarlo | Lo cambia de sitio |
 | Clic en el icono de la bandeja | Se asoma por delante de las ventanas un momento |
+| Clic en su reloj | Abre la mesa o, si ya ha sonado, lo recoge |
 | Clic en una visita | Le hace un mimo |
-| Clic derecho | Actualizaciones, diario, álbum, tienda, nombre, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
+| Clic derecho | Actualizaciones, diario, álbum, tienda, mesa, nombre, avisos, notas, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
 
-Al pie de su panel están sus cinco sitios, y desde cada uno se vuelve con la flecha:
+Al pie de su panel están sus seis sitios, y desde cada uno se vuelve con la flecha:
 
 | Sitio | Qué es |
 |---|---|
@@ -38,6 +39,7 @@ Al pie de su panel están sus cinco sitios, y desde cada uno se vuelve con la fl
 | **Vitrina** | Los tesoros que ha encontrado; abajo, los de los días especiales |
 | **Amigos** | Un corcho con la foto de cada visita |
 | **Tienda** | Un puesto con accesorios y cosas para su rincón, a cambio de estrellitas |
+| **Mesa** | Un reloj que te avisa cuando se lo pides y una libreta de notas |
 
 El **lápiz** de la esquina le pone nombre.
 
@@ -55,6 +57,14 @@ El botón **Jugar** de su panel ofrece cuatro. Si tiene visita, juegan los dos.
 | Eco | Canta una melodía con cuatro luces y la repites. Cada vez añade una nota, y te perdona un despiste |
 
 No se pierde nunca. Si te vas a medias, el juego se recoge solo, y el aspa lo deja en cualquier momento.
+
+## Mesa
+
+![La mesa: el reloj para pedirle un aviso y la libreta de notas](mesa.png)
+
+**El reloj.** Elige 5, 10, 25, 45 o 60 minutos (también en clic derecho > **Avísame dentro de…**). Mientras cuenta, Titilo tiene un despertador a su lado y se mueve menos, para no distraerte. Al acabar suena suave, con el volumen que tengas puesto, y se asoma por delante de las ventanas. Con un juego o una presentación a pantalla completa solo suena, y se asoma cuando acabas. El despertador espera en el suelo hasta que lo recoges, y sigue contando aunque cierres el programa.
+
+**La libreta.** Caben seis notas. Pulsa **Apuntar algo** (también en clic derecho), escribe y pulsa Intro; con Control + V puedes pegar. Un clic en una nota la marca como hecha, y las hechas se tiran al cerrar la mesa. Si pasas a otra ventana a medio escribir, la nota se guarda.
 
 ## Tienda
 
@@ -158,11 +168,11 @@ La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, per
 - **Tamaño de pantalla:** se dibuja a la escala de tu monitor, sin emborronarse.
 - **Luz:** toma un poco del color de lo que tiene detrás. Para eso mira solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores, que no se guarda ni se envía.
 - **Uno solo:** si lo abres cuando ya está abierto, se asoma el que había; nunca hay dos a la vez.
-- **Potencia:** se dibuja con toda fluidez cuando te acercas y con menos fotogramas cuando está a solas. En un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si una ventana lo tapa deja de dibujarse.
+- **Potencia:** se dibuja con toda fluidez cuando te acercas y con menos fotogramas cuando está a solas. En un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si otras ventanas lo tapan por completo deja de dibujarse.
 
 ## Recuerdos
 
-- **Nombre:** haz clic en el lápiz, escríbelo y pulsa Intro. Es el único momento en que toma el teclado; al acabar lo devuelve a la ventana en la que estabas.
+- **Nombre:** haz clic en el lápiz, escríbelo y pulsa Intro. Solo toma el teclado para esto y para apuntar notas; al acabar lo devuelve a la ventana en la que estabas.
 - **Regalitos:** más o menos una vez al día encuentra algo y lo deja envuelto en el suelo. No avisa ni amontona paquetes. Hay 12 tesoros corrientes y 8 que solo aparecen en días especiales.
 - **Diario:** apunta en primera persona lo que os pasa de verdad: su primera baya, una manía recién descubierta, cuándo crece, qué habéis hecho cada día. Guarda 200 anotaciones; al llenarse olvida los días corrientes más antiguos, nunca los momentos importantes.
 
@@ -231,4 +241,4 @@ Huevo → Cría → Brote → Joven → Pleno. Crece con los cuidados, no con el
 
 No muere. Si lo descuidas se pone mustio o enferma, pero siempre se recupera. Duerme de 23 a 8 h, algo antes o después según su carácter; puedes arroparlo o despertarlo un rato. Con la aplicación cerrada, el tiempo pasa cuatro veces más despacio.
 
-La partida se guarda en `%USERPROFILE%\Saved Games\Titilo\titilo.json`.
+La partida se guarda en `%USERPROFILE%\Saved Games\Titilo\titilo.json`. Una vez al día se aparta una copia (`titilo.copia.json`), que se recupera sola si la partida se estropea.

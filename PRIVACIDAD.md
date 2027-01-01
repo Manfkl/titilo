@@ -12,6 +12,8 @@ La partida está en `%USERPROFILE%\Saved Games\Titilo` y contiene:
 - tus ajustes, como el tamaño, el sonido o la posición;
 - el día y el mes de tu cumpleaños, solo si los eliges;
 - las tarjetas de las mascotas que has invitado;
+- las notas que escribes en su libreta y el aviso que le has pedido, que nunca salen de tu equipo;
+- una copia de la partida del día anterior (`titilo.copia.json`);
 - si el programa falla, un archivo de texto (`titilo-fallo.txt`) con el punto del programa donde ocurrió. No se envía a nadie.
 
 De eso solo sale de tu equipo la tarjeta de tu mascota, y solo si la compartes (lo explica el apartado «Amigos al día»). Para borrarlo, elimina esa carpeta. Si quitas la versión de Microsoft Store, la carpeta se conserva hasta que la borres tú.
@@ -19,7 +21,7 @@ De eso solo sale de tu equipo la tarjeta de tu mascota, y solo si la compartes (
 ## Qué mira mientras funciona
 
 - **Pantalla:** para tomar la luz de tu fondo, lee solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores. No la guarda ni la envía.
-- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada» o «Abrir el regalo copiado», y solo escribe en él cuando copias tu tarjeta o un regalo.
+- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada» o «Abrir el regalo copiado», o cuando pegas texto en una nota con Control + V, y solo escribe en él cuando copias tu tarjeta o un regalo.
 
 ## Qué compartes tú
 
