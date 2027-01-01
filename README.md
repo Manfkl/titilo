@@ -18,7 +18,8 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 
 | Acción | Qué hace |
 |---|---|
-| Clic en Titilo | Muestra sus botones y su estado (se recogen solos) |
+| Clic en Titilo | Hace un gesto muy suyo y muestra sus botones (se recogen solos) |
+| Clic en el adorno de la fiesta | Cada uno reacciona a su manera |
 | Pasarle el cursor de lado a lado | Caricias |
 | Clic en la pelota | La lanza; cinco toques completan el juego |
 | Clic en una pelusa | La limpia |
@@ -28,7 +29,19 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Clic en una visita | Le hace un mimo |
 | Clic derecho | Actualizaciones, diario, álbum, tienda, nombre, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
 
-Arriba, en su panel, hay tres botones más: la **bolsa** abre la tienda, el **librito** abre su diario (con el álbum, los tesoros y los amigos en las demás pestañas) y el **lápiz** le pone nombre.
+Al pie de su panel están sus cinco sitios, y desde cada uno se vuelve con la flecha:
+
+| Sitio | Qué es |
+|---|---|
+| **Diario** | Un cuaderno escrito a mano con lo que habéis vivido |
+| **Álbum** | Las fotos de los aspectos que ya han salido |
+| **Vitrina** | Los tesoros que ha encontrado; abajo, los de los días especiales |
+| **Amigos** | Un corcho con la foto de cada visita |
+| **Tienda** | Un puesto con accesorios, a cambio de estrellitas |
+
+El **lápiz** de la esquina le pone nombre.
+
+![El panel, el diario, la vitrina y el corcho de los amigos](sitios.png)
 
 ## Juegos
 
@@ -53,7 +66,7 @@ Se compran con **estrellitas**, que ganáis jugando y cuidándolo. No se pagan c
 
 ### Regalar accesorios a un amigo
 
-1. En la pestaña **Amigos** del librito, haz clic en el paquetito de su ficha. Para que aparezca, antes tiene que haber venido de visita.
+1. En **Amigos**, haz clic en el paquetito de su ficha. Para que aparezca, antes tiene que haber venido de visita.
 2. Elige el accesorio y pulsa **Envolver y copiar**. Deja de ser tuyo.
 3. Pega el mensaje en el chat. Tu amigo lo copia y, en su Titilo, hace clic derecho > **Visitas** > **Abrir el regalo copiado**.
 
@@ -81,7 +94,7 @@ El Titilo de un amigo puede venir a pasar un rato con el tuyo. No hace falta int
 2. Tú copias ese mensaje entero.
 3. En el tuyo, clic derecho > **Visitas** > **Invitar con la tarjeta copiada**.
 
-La visita dura unos diez minutos (o hasta que la despidas o el tuyo se duerma). Cada amigo trae un regalo al día como mucho, y el diario lo cuenta. Luego queda en la pestaña **Amigos** del librito, donde caben 27: con un clic vuelve cuando quieras. Vuelve tal como era en su última tarjeta; si ha crecido o cambiado, pídele otra.
+La visita dura unos diez minutos (o hasta que la despidas o el tuyo se duerma). Cada amigo trae un regalo al día como mucho, y el diario lo cuenta. Luego queda en el corcho de **Amigos**, donde caben 27: con un clic vuelve cuando quieras. Vuelve tal como era en su última tarjeta; si ha crecido o cambiado, pídele otra.
 
 Juntos no se limitan a repetir el mismo gesto: uno propone, el otro lo mira y contesta a su manera.
 
@@ -101,7 +114,8 @@ La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, per
 - **Windows 10 y 11:** esquinas y tipo de letra de cada uno.
 - **Tamaño de pantalla:** se dibuja a la escala de tu monitor, sin emborronarse.
 - **Luz:** toma un poco del color de lo que tiene detrás. Para eso mira solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores, que no se guarda ni se envía.
-- **Potencia:** en un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si una ventana lo tapa deja de dibujarse.
+- **Uno solo:** si lo abres cuando ya está abierto, se asoma el que había; nunca hay dos a la vez.
+- **Potencia:** se dibuja con toda fluidez cuando te acercas y con menos fotogramas cuando está a solas. En un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si una ventana lo tapa deja de dibujarse.
 
 ## Recuerdos
 
@@ -113,11 +127,11 @@ La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, per
 
 | Fiesta | Fechas | Qué lleva |
 |---|---|---|
-| Año Nuevo | 31 dic y 1 ene | Chistera y confeti |
-| Reyes | 5 y 6 ene | Corona |
-| San Valentín | 12 a 14 feb | Lazo y corazones |
-| Primavera | 20 mar a 5 abr | Corona de flores |
-| Verano | 21 jun a 15 jul | Sombrero de paja |
+| Año Nuevo | 31 dic y 1 ene | Chistera, confeti y árbol con luces |
+| Reyes | 5 y 6 ene | Corona y árbol con luces |
+| San Valentín | 12 a 14 feb | Lazo, corazones y una maceta con más corazones |
+| Primavera | 20 mar a 5 abr | Corona y maceta de flores |
+| Verano | 21 jun a 15 jul | Sombrero de paja y sombrilla |
 | Halloween | 24 oct a 1 nov | Sombrero de bruja y calabaza |
 | Navidad | 8 dic a 4 ene | Gorro y árbol con luces |
 | Tu cumpleaños | El día que elijas | Gorro de fiesta y globos; te felicita cuando te acercas |
@@ -140,7 +154,7 @@ Al cuidarlo se llena la barra de **Amistad**. Cada vez que se completa ganas una
 
 ![El álbum, con los aspectos conseguidos y las siluetas de los que faltan](album.png)
 
-El **álbum** es una pestaña del librito. Enseña dibujados los que ya han salido y, de los demás, solo la silueta y la rareza. Con un clic le pones cualquiera de los tuyos. Cambiar de aspecto no afecta a su evolución.
+El **álbum** enseña en fotos los que ya han salido y, de los demás, solo la silueta y la rareza. Con un clic le pones cualquiera de los tuyos. Cambiar de aspecto no afecta a su evolución.
 
 ## Cada uno es distinto
 
