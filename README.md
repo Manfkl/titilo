@@ -28,7 +28,7 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Clic en el icono de la bandeja | Se asoma por delante de las ventanas un momento |
 | Clic en su reloj | Abre la mesa o, si ya ha sonado, lo recoge |
 | Clic en una visita | Le hace un mimo |
-| Clic derecho | Actualizaciones, diario, álbum, tienda, mesa, nombre, avisos, notas, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
+| Clic derecho | Actualizaciones, diario, álbum, tienda, mesa, foto, nombre, avisos, notas, visitas, cumpleaños, temporadas, sonido, tamaño, inicio con Windows, salir |
 
 Al pie de su panel están sus seis sitios, y desde cada uno se vuelve con la flecha:
 
@@ -47,7 +47,7 @@ El **lápiz** de la esquina le pone nombre.
 
 ## Juegos
 
-El botón **Jugar** de su panel ofrece cuatro. Si tiene visita, juegan los dos.
+El botón **Jugar** de su panel ofrece cinco. Si tiene visita, juegan los dos.
 
 | Juego | Cómo se juega |
 |---|---|
@@ -55,8 +55,17 @@ El botón **Jugar** de su panel ofrece cuatro. Si tiene visita, juegan los dos.
 | Lluvia de estrellas | Titilo sigue tu cursor: llévalo debajo de las que caen. Las rosadas valen por tres |
 | Escondite | Se esconde tras un arbusto. Espera a que asome y haz clic; son tres rondas |
 | Eco | Canta una melodía con cuatro luces y la repites. Cada vez añade una nota, y te perdona un despiste |
+| Tres en raya | Tú pones estrellas y él, corazones. Son tres rondas, y empieza uno cada vez |
 
-No se pierde nunca. Si te vas a medias, el juego se recoge solo, y el aspa lo deja en cualquier momento.
+No se pierde nunca: gane quien gane, lo celebra. Si te vas a medias, el juego se recoge solo, y el aspa lo deja en cualquier momento.
+
+## Fotos
+
+![Cuatro fotos: de día, de noche, en verano y con ocho amigos](fotos.png)
+
+Clic derecho > **Hacer una foto**. Posa, sonríe y queda una instantánea con su nombre, la fecha y todos los que estén de visita, sobre un paisaje de la hora y la estación. De tu escritorio no sale nada.
+
+Se guarda en **Imágenes > Titilo** y se queda copiada, así que puedes pegarla directamente en un chat.
 
 ## Mesa
 
@@ -168,7 +177,7 @@ La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, per
 - **Tamaño de pantalla:** se dibuja a la escala de tu monitor, sin emborronarse.
 - **Luz:** toma un poco del color de lo que tiene detrás. Para eso mira solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores, que no se guarda ni se envía.
 - **Uno solo:** si lo abres cuando ya está abierto, se asoma el que había; nunca hay dos a la vez.
-- **Potencia:** se dibuja con toda fluidez cuando te acercas y con menos fotogramas cuando está a solas. En un equipo modesto o con el ahorro de batería dibuja menos fotogramas, y si otras ventanas lo tapan por completo deja de dibujarse.
+- **Potencia:** se dibuja con toda fluidez cuando te acercas y con menos fotogramas cuando está a solas. En un equipo modesto o con el ahorro de batería dibuja menos fotogramas, si otras ventanas lo tapan por completo deja de dibujarse, y con el cursor olvidado a su lado también descansa. Cuando empieza un juego o un vídeo a pantalla completa se aparta, aunque lo tengas siempre por encima.
 
 ## Recuerdos
 

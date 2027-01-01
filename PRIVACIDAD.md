@@ -16,12 +16,14 @@ La partida está en `%USERPROFILE%\Saved Games\Titilo` y contiene:
 - una copia de la partida del día anterior (`titilo.copia.json`);
 - si el programa falla, un archivo de texto (`titilo-fallo.txt`) con el punto del programa donde ocurrió. No se envía a nadie.
 
-De eso solo sale de tu equipo la tarjeta de tu mascota, y solo si la compartes (lo explica el apartado «Amigos al día»). Para borrarlo, elimina esa carpeta. Si quitas la versión de Microsoft Store, la carpeta se conserva hasta que la borres tú.
+Las fotos que le haces se guardan en la carpeta Imágenes > Titilo. Solo salen la mascota, su objeto, sus visitas, sus nombres y la fecha: nada de tu pantalla. Titilo no las envía a nadie.
+
+De la partida solo sale de tu equipo la tarjeta de tu mascota, y solo si la compartes (lo explica el apartado «Amigos al día»). Para borrarlo, elimina la carpeta de la partida; las fotos se borran aparte. Si quitas la versión de Microsoft Store, la carpeta se conserva hasta que la borres tú.
 
 ## Qué mira mientras funciona
 
 - **Pantalla:** para tomar la luz de tu fondo, lee solo el trozo de pantalla que ocupa y lo reduce a una mancha de 32 × 22 colores. No la guarda ni la envía.
-- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada» o «Abrir el regalo copiado», o cuando pegas texto en una nota con Control + V, y solo escribe en él cuando copias tu tarjeta o un regalo.
+- **Portapapeles:** solo lo lee cuando pulsas «Invitar con la tarjeta copiada» o «Abrir el regalo copiado», o cuando pegas texto en una nota con Control + V, y solo escribe en él cuando copias tu tarjeta o un regalo, o al hacer una foto.
 
 ## Qué compartes tú
 
