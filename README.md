@@ -19,7 +19,7 @@ Cuando lo instales aparecerá un huevo en tu esquina: haz clic en él.
 | Acción | Qué hace |
 |---|---|
 | Clic en Titilo | Hace un gesto muy suyo y muestra sus botones (se recogen solos) |
-| Clic en el adorno de la fiesta | Cada uno reacciona a su manera |
+| Clic en el objeto que lo acompaña | Cada uno reacciona a su manera |
 | Pasarle el cursor de lado a lado | Caricias |
 | Clic en la pelota | La lanza; cinco toques completan el juego |
 | Clic en una pelusa | La limpia |
@@ -164,7 +164,10 @@ Al nacer recibe una personalidad propia, que conserva aunque le cambies el aspec
 - **Tres manías** de once: tararear, voltereta, bailar, estornudar, perseguirse la cola, dar cabezadas, mirar las estrellas, abrazarse, frotarse la barriga, brincar o cazar luciérnagas.
 - **Andares:** a pasitos, a saltitos, patoso o casi flotando.
 - **Saludo** cuando vuelves tras un rato. Los tímidos primero se sonrojan, hasta que cogen confianza.
+- **Un objeto propio,** que va con su primera manía y lo acompaña los días sin fiesta: gramófono, telescopio, setas de luz, molinillo o arbusto de bayas.
 - **Comida favorita y rincón preferido.**
+
+![Los cinco objetos, en reposo y al tocarlos](objetos.png)
 
 Tu trato lo va moldeando: los mimos lo hacen más cariñoso y menos tímido; el juego, más inquieto.
 
