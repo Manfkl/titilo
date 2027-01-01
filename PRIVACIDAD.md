@@ -1,8 +1,8 @@
 # Privacidad de Titilo
 
-Última actualización: 31 de diciembre de 2026.
+Última actualización: 1 de enero de 2027.
 
-Titilo no recoge, no envía y no vende datos personales. No tiene cuentas, anuncios ni estadísticas de uso.
+Titilo no recoge ni vende datos personales. No tiene cuentas, anuncios ni estadísticas de uso.
 
 ## Qué guarda en tu equipo
 
@@ -13,7 +13,7 @@ La partida está en `%USERPROFILE%\Saved Games\Titilo` y contiene:
 - el día y el mes de tu cumpleaños, solo si los eliges;
 - las tarjetas de las mascotas que has invitado.
 
-Nada de eso sale de tu equipo por su cuenta. Para borrarlo, elimina esa carpeta. Si quitas la versión de Microsoft Store, la carpeta se conserva hasta que la borres tú.
+De eso solo sale de tu equipo la tarjeta de tu mascota, y solo si la compartes (lo explica el apartado «Amigos al día»). Para borrarlo, elimina esa carpeta. Si quitas la versión de Microsoft Store, la carpeta se conserva hasta que la borres tú.
 
 ## Qué mira mientras funciona
 
@@ -22,14 +22,23 @@ Nada de eso sale de tu equipo por su cuenta. Para borrarlo, elimina esa carpeta.
 
 ## Qué compartes tú
 
-La tarjeta de visita es un texto que decides enviar a un amigo por el medio que quieras. Lleva el nombre, el aspecto, los accesorios, la etapa y la personalidad de tu mascota, un regalo y un número al azar que la distingue. No incluye tu cumpleaños ni datos de tu equipo.
+La tarjeta de visita es un texto que decides enviar a un amigo por el medio que quieras. Lleva el nombre, el aspecto, los accesorios, la etapa y la personalidad de tu mascota, un regalo, un número al azar que la distingue y la dirección donde se pone al día. No incluye tu cumpleaños ni datos de tu equipo.
 
 Los accesorios que regalas viajan igual: el mensaje lleva el nombre de tu mascota, el accesorio y el número de la mascota que puede abrirlo.
+
+## Amigos al día
+
+Cuando copias tu tarjeta por primera vez, Titilo crea un buzón con una clave al azar. Desde entonces deja allí la tarjeta de tu mascota cada vez que cambia, y cada pocos minutos pregunta por las de tus amigos.
+
+- **Qué se guarda:** la última tarjeta, cifrada en tu equipo antes de salir; un identificador al azar, y la fecha del cambio. No se guarda tu nombre, tu correo ni tu dirección IP.
+- **Quién puede leerla:** quien tenga tu tarjeta de visita. El servidor no tiene la clave.
+- **Qué se puede saber desde el servidor:** por qué identificadores pregunta cada conexión y cuándo. El servidor está en Cloudflare, que ve la dirección IP como cualquier página que visitas.
+- **Cómo se desactiva:** clic derecho > Visitas > «Mantenernos al día por internet». La tarjeta se borra del servidor y queda solo el identificador con la fecha, para que nadie pueda reponer una antigua. Lo que lleva más de 400 días sin cambios se elimina cuando llegan buzones nuevos.
 
 ## Internet
 
 - **Versión de Microsoft Store:** Titilo no se conecta a internet. Las actualizaciones las gestiona Microsoft Store, con la política de privacidad de Microsoft.
-- **Versión descargada de GitHub:** consulta una vez al día si hay una versión nueva. GitHub ve esa conexión, incluida la dirección IP, como al abrir cualquier página. Se desactiva en clic derecho > Actualizaciones.
+- **Versión descargada de GitHub:** se pone al día con tus amigos, como se explica arriba, y consulta una vez al día si hay una versión nueva. GitHub ve esa conexión, incluida la dirección IP, como al abrir cualquier página. La consulta de versiones se desactiva en clic derecho > Actualizaciones.
 
 ## Contacto
 

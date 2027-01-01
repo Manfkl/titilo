@@ -84,17 +84,17 @@ Para quitarlo, está en «Aplicaciones instaladas» de Windows. La partida se co
 
 El Titilo instalado pregunta a GitHub una vez al día si hay una versión nueva. Si la hay, la descarga, comprueba su firma y se cambia por ella mientras no lo estás mirando. No avisa y no pierde la partida.
 
-Es lo único para lo que usa internet, y no envía nada de ti ni de tu mascota (GitHub ve la conexión, como al abrir cualquier página). Se desactiva con clic derecho > **Actualizaciones** > **Actualizarse automáticamente**; ahí también puedes buscar una versión al momento.
+Para esto no envía nada de ti ni de tu mascota (GitHub ve la conexión, como al abrir cualquier página). Se desactiva con clic derecho > **Actualizaciones** > **Actualizarse automáticamente**; ahí también puedes buscar una versión al momento.
 
 ## Visitas entre amigos
 
-El Titilo de un amigo puede venir a pasar un rato con el tuyo. No hace falta internet: se intercambia una **tarjeta**, que es un mensaje de texto.
+El Titilo de un amigo puede venir a pasar un rato con el tuyo. Para conoceros se intercambia una **tarjeta**, que es un mensaje de texto. Basta con hacerlo una vez.
 
 1. Tu amigo hace clic derecho en su Titilo > **Visitas** > **Copiar mi tarjeta**, y te pega el mensaje en cualquier chat.
 2. Tú copias ese mensaje entero.
 3. En el tuyo, clic derecho > **Visitas** > **Invitar con la tarjeta copiada**.
 
-La visita dura unos diez minutos (o hasta que la despidas o el tuyo se duerma). Cada amigo trae un regalo al día como mucho, y el diario lo cuenta. Luego queda en el corcho de **Amigos**, donde caben 27: con un clic vuelve cuando quieras. Vuelve tal como era en su última tarjeta; si ha crecido o cambiado, pídele otra.
+La visita dura unos diez minutos (o hasta que la despidas o el tuyo se duerma). Cada amigo trae un regalo al día como mucho, y el diario lo cuenta. Luego queda en el corcho de **Amigos**, donde caben 27: con un clic vuelve cuando quieras. Si crece o cambia, lo verás solo (está explicado más abajo).
 
 Juntos no se limitan a repetir el mismo gesto: uno propone, el otro lo mira y contesta a su manera.
 
@@ -106,7 +106,33 @@ Juntos no se limitan a repetir el mismo gesto: uno propone, el otro lo mira y co
 
 Lo que más hacen depende de cómo sean los dos. Si le das de comer al tuyo, la visita también come, y si juegas a la pelota, se apunta. En cuanto lo tocas, dejan la escena y te atienden.
 
-La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, personalidad, un regalo y un número al azar que lo distingue. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar» o «Abrir el regalo».
+### Siempre al día
+
+Cuando os habéis dado la tarjeta, cada Titilo se entera de los cambios del otro: si crece, si estrena gorro o si cambia de nombre o de aspecto. Lo mira cada diez minutos, y cada minuto mientras tienes abierto el corcho de **Amigos**. Nunca avisa: lo ves cuando miras.
+
+- **Hace falta que los dos tengáis la versión 0.11 o posterior.** Las tarjetas anteriores no llevan la dirección: dádsela otra vez, y será la última.
+- Cada uno ve a quien le ha dado su tarjeta. Para veros los dos, pasáosla los dos.
+- La tarjeta viaja **cifrada**: quien lleva el servidor no puede leerla, y solo la abre quien tenga tu tarjeta de visita.
+- Hasta que no copias tu tarjeta por primera vez, no se envía nada. Se desactiva en clic derecho > **Visitas** > **Mantenernos al día por internet**, y entonces la tuya se retira del servidor.
+
+### Todos a la vez
+
+Pueden venir hasta **ocho amigos juntos**. Invítalos de uno en uno o, en **Amigos**, pulsa **¡Que vengan todos!** (también está en clic derecho > **Visitas**). Si tienes más de ocho, vienen primero los que llevan más tiempo sin venir.
+
+![Ocho amigos junto a la hoguera, con la luz, en la foto y durmiendo la siesta](grupo.png)
+
+Se colocan en dos filas y, cada poco, hacen algo que solo pasa en grupo:
+
+- **La ola**, cada vez más deprisa, y **la conga**.
+- **El coro**: uno dirige, cada cual canta su nota y acaban todos a la vez.
+- **La torre**: se suben unos encima de otros, se tambalean y se bajan.
+- **La hoguera**: uno cuenta un cuento, con susto incluido.
+- **La ronda de luz**, que crece al pasar de mano en mano y estalla en forma de corazón.
+- **La foto de grupo**, en la que siempre sale mal alguno.
+- **La siesta en montón**, **el abrazo de todos** y **la guirnalda**, que enlaza sus antenas.
+- **Quietos como estatuas**: se acercan de puntillas mientras uno cuenta, y a alguno se le escapa la risa.
+
+La tarjeta solo lleva cosas del muñeco: nombre, aspecto, accesorios, etapa, personalidad, un regalo, un número al azar que lo distingue y la dirección donde se pone al día. No incluye tu cumpleaños ni nada de tu equipo. El portapapeles solo se lee cuando pulsas «Invitar» o «Abrir el regalo».
 
 ## Se adapta a cada equipo
 
